@@ -1,0 +1,25 @@
+{
+  "name": "@llama-swap-ai/pi-extension",
+  "version": "0.1.0",
+  "description": "Use llama-swap models in Pi",
+  "license": "Apache-2.0",
+  "type": "module",
+  "keywords": ["pi-package", "llama-swap"],
+  "files": ["src"],
+  "pi": { "extensions": ["./src/extension.ts"] },
+  "scripts": {
+    "check": "tsc",
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "^1.11.0",
+    "@earendil-works/pi-coding-agent": "^1.11.0",
+    "@types/node": "^22.19.0",
+    "typescript": "~5.8.3"
+  },
+  "engines": { "node": ">=22.19.0" }
+}
